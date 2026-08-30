@@ -17,6 +17,11 @@ This assignment demonstrates three fundamental concepts of Automata Theory using
 The programs implement the automata using transition tables, process input strings, determine acceptance/rejection, and convert the given NFA into an equivalent DFA.
 
 ---
+## 🎥 Demonstration Video
+
+Link: 
+
+---
 
 # 1. Deterministic Finite Automaton (DFA)
 
